@@ -1,5 +1,13 @@
 import { Text, View } from "react-native";
 
+interface Naruto{
+  ide: string; 
+  url: string;
+  width: number;
+  height: number;
+}
+
+
 export default function Index() {
   return (
     <View
